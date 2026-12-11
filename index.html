@@ -249,9 +249,10 @@ h1.title{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:600;line-height:1.25;let
 .cv-role{margin-top:26px;padding:18px 22px;border-radius:18px;background:var(--card);border-right:3px solid var(--c);font-size:.95rem;line-height:1.9;color:#30353C}
 .cv-role small{display:block;color:var(--c);font-weight:600;font-size:.78rem;margin-bottom:4px}
 .phone{position:relative;justify-self:center;width:min(340px,100%);aspect-ratio:9/16;border-radius:38px;padding:10px;background:#0B0B0C;box-shadow:0 40px 80px -30px color-mix(in srgb,var(--c) 60%,#000),0 0 0 1px rgba(0,0,0,.1)}
-.phone.wide{aspect-ratio:16/10;width:100%;border-radius:24px}
+.phone.wide{aspect-ratio:16/9;width:100%;box-sizing:border-box;border-radius:24px;align-self:center}
 .phone video,.phone img{width:100%;height:100%;object-fit:cover;border-radius:30px;background:#111}
 .phone.wide video{border-radius:16px}
+.phone.wide::before{inset:-30px 0}
 .phone::before{content:"";position:absolute;inset:-40px;z-index:-1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 30%,transparent),transparent 70%);filter:blur(30px)}
 .sound{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:100px;border:none;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);font-size:.85rem;font-weight:500;color:#0B0B0C;box-shadow:0 8px 20px rgba(0,0,0,.25);transition:.3s}
 .sound:hover{transform:translateX(-50%) scale(1.05)}
@@ -315,12 +316,13 @@ h1.title{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:600;line-height:1.25;let
 .lb .lb-cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:.9rem;opacity:.85}
 .lb img{transition:opacity .25s}
 @media(max-width:980px){.camps2{grid-template-columns:repeat(2,1fr)}.cv-hero{grid-template-columns:1fr;gap:44px}.cv-steps{grid-template-columns:1fr;gap:30px}.cv-steps-head{position:relative;top:0}.cv-steps-head .big{display:none}}
-@media(max-width:600px){.camps2{grid-template-columns:1fr}.cv-meta{grid-template-columns:1fr 1fr}.phone{width:78%}.next-camp .in{min-height:220px}.next-camp{min-height:220px}}
+@media(max-width:600px){.camps2{grid-template-columns:1fr}.cv-meta{grid-template-columns:1fr 1fr}.phone{width:78%}.phone.wide{width:100%}.next-camp .in{min-height:220px}.next-camp{min-height:220px}}
 @supports not (aspect-ratio:1/1){
   .camp2{height:0;padding-bottom:125%}
   .shot .im{height:0;padding-bottom:125%}
   .shot .im img{position:absolute;inset:0}
   .phone{height:0;padding-bottom:177.7%}
+  .phone.wide{padding-bottom:56.25%}
   .phone video{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px)}
   .f-body{height:0;padding-bottom:78%}
 }
@@ -547,6 +549,103 @@ const SERVICES = [
      {type:"youtube", id:"VIDEO_ID"}
    (اترك src فاضي ليظهر مكان بديل) */
 const BRANDS = [
+  {
+    id:"edra", name:"إدرا", nameEn:"EDRA HOUSE", color:"#483433", accent:"#483433",
+    logo:"assets/edra-logo-white.png",
+    field:"مقهى · الرس",
+    about:"رافقت إدرا من مرحلة الافتتاح: بنيت مسارًا تسويقيًا واضحًا للعلامة، وطرحت فكرة شخصية تمثّل إدرا وجسّدتها في المحتوى والتجارب، وأشرفت على الافتتاح وتصاميمه من البداية إلى النهاية.",
+    work:["المسار التسويقي","شخصية العلامة","إدارة الافتتاح","التجارب التفاعلية","دعوات المشاهير","لعبة تفاعلية"],
+    campaigns:[
+      { id:"grand-opening", name:"حملة افتتاح إدرا", tagline:"THE FIRST OF MANY, TOGETHER", type:"افتتاح · تجربة داخل المقهى", date:"الافتتاح", platforms:"داخل المقهى · منصات التواصل · المؤثرين",
+        summary:"لم يكن الافتتاح مجرد بداية لمكان جديد، بل بداية علاقة بين إدرا وعملائها. لذلك بُنيت الحملة حول مفهوم المشاركة وصناعة الذكريات، بدءًا من أول كوب وحتى اللحظات القادمة التي سيعيشها العميل مع إدرا.",
+        role:"ابتكار فكرة الحملة وشعارها، والإشراف على تصاميم الافتتاح كاملة، وإدارة التنفيذ من البداية إلى النهاية.",
+        highlightsTitle:"أبرز محاور الحملة",
+        highlights:[
+          ["الفكرة والشعار","صياغة فكرة الحملة وشعارها «أول كوب من كثير بنعيشها مع بعض»، لتكون رسالة تمتد بعد الافتتاح."],
+          ["الإشراف على التصاميم","الإشراف على جميع تصاميم الافتتاح، وتطبيق هوية إدرا على كل تفاصيل التجربة."],
+          ["عربة الضيافة","عربة تحمل هوية إدرا، يقدّم منها موظف الضيافة للزوار بطريقة مختلفة عن التقديم التقليدي."],
+          ["درج الذكريات","لعبة في الواقع: يسحب الزائر الدرج ليحصل على هدية من ستيكرات إدرا، تحت عبارة «Our First Hello, A Memory to Keep»."],
+          ["التوزيعات","توزيعات تحمل رسالة الحملة وتاريخ الافتتاح وشعار إدرا، ليحتفظ بها الزائر كذكرى."],
+          ["تنسيق الطاولات","ورد سماوي على الطاولات مع بطاقة تحمل رسالة الحملة وQR لحساب إدرا."],
+          ["حضور الشخصية","توظيف شخصية إدرا داخل المكان كعنصر بصري مميز وقابل للتصوير."],
+          ["التنفيذ يوم الافتتاح","إدارة التنفيذ الميداني وتنسيق الفريق والتفاصيل خلال يوم الافتتاح."]
+        ],
+        outcome:"افتتاح متكامل حوّل اليوم الأول إلى تجربة يشارك فيها الزائر ويخرج منها بذكرى، مع عناصر قابلة للاستمرار والتطوير في المناسبات والحملات القادمة.",
+        media:[
+          {type:"video",src:"assets/edra-opening.mp4",poster:"assets/edra-opening-poster.jpg",wide:true},
+          {type:"image",src:"assets/edra-op-5.jpg",caption:"درج الذكريات"},
+          {type:"image",src:"assets/edra-op-2.jpg",caption:"عربة الضيافة"},
+          {type:"image",src:"assets/edra-op-3.jpg",caption:"تجهيز الضيافة"},
+          {type:"image",src:"assets/edra-op-4.jpg",caption:"البار يوم الافتتاح"},
+          {type:"image",src:"assets/edra-op-6.jpg",caption:"تنسيق الطاولة"},
+          {type:"image",src:"assets/edra-op-7.jpg",caption:"بطاقة الذكرى"},
+          {type:"image",src:"assets/edra-op-1.jpg",caption:"تفاصيل الهوية على زي الفريق"}
+        ] },
+      { id:"teaser", name:"المقطع التشويقي", tagline:"Before the Experience", type:"تشويق قبل الافتتاح", date:"قبل الافتتاح", platforms:"منصات التواصل",
+        summary:"مقطع تشويقي سبق الافتتاح، يرافق الباريستا وهو يجهّز القهوة داخل المقهى، بعبارات تبني الترقب خطوة بخطوة: «ما قبل التجربة»، «البدايات الجديدة تُبنى تفصيلة تلو الأخرى»، «حتى تكتمل التجربة».",
+        role:"فكرة المقطع وكتابة عباراته والإشراف على تنفيذه.",
+        highlightsTitle:"أبرز محاور المقطع",
+        highlights:[
+          ["بناء الترقب","تقديم المكان قبل افتتاحه بشكل تدريجي يثير فضول الجمهور."],
+          ["الرسائل","كتابة عبارات ثنائية اللغة تربط التفاصيل الصغيرة بفكرة التجربة المكتملة."],
+          ["حضور الشخصية","ظهور شخصية إدرا على شاشة البار لتمهيد تعرّف الجمهور عليها."]
+        ],
+        outcome:"مقطع هادئ يشبه هوية إدرا، مهّد للافتتاح ورفع ترقب الجمهور قبل التجربة.",
+        media:[
+          {type:"video",src:"assets/edra-teaser.mp4",poster:"assets/edra-teaser-poster.jpg",wide:true},
+          {type:"image",src:"assets/edra-tz-1.jpg",caption:"ما قبل التجربة"},
+          {type:"image",src:"assets/edra-tz-2.jpg",caption:"البدايات الجديدة تُبنى"},
+          {type:"image",src:"assets/edra-tz-3.jpg",caption:"حتى تكتمل التجربة"}
+        ] },
+      { id:"character", name:"شخصية إدرا", type:"شخصية العلامة", date:"2026", platforms:"المحتوى · داخل المقهى · اللعبة",
+        summary:"طرحت فكرة شخصية تمثّل إدرا وتكون حاضرة في الواقع، تعكس هدوء العلامة وقربها من عملائها. صُممت بخطوط انسيابية مستوحاة من شعار إدرا وألوانها، لتكون وجهًا ثابتًا للعلامة في المحتوى والتجارب.",
+        role:"طرح فكرة الشخصية وتوجيه تصميمها، ثم تجسيدها في المقاطع والمحتوى والتجارب.",
+        highlightsTitle:"أبرز المحاور",
+        highlights:[
+          ["الفكرة","ابتكار شخصية تمثّل إدرا وتعيش في المكان، بدل الاكتفاء بالشعار."],
+          ["التوجه التصميمي","توجيه تصميم الشخصية لتستلهم خطوطها وألوانها من هوية إدرا، مع أطراف مبسطة تسهّل تحريكها."],
+          ["التجسيد في الواقع","تجسيد الشخصية داخل المقهى في الرس من خلال مقاطع تظهر فيها جالسة مع كوب قهوة."],
+          ["الحضور في الحملات","توظيف الشخصية في المقطع التشويقي ودعوات المشاهير ولعبة إدرا."]
+        ],
+        outcome:"شخصية أصبحت جزءًا من هوية إدرا، تربط بين المحتوى والتجربة داخل المقهى وتمنح العلامة حضورًا أقرب للعملاء.",
+        media:[
+          {type:"video",src:"assets/edra-character.mp4",poster:"assets/edra-char-poster.jpg"},
+          {type:"image",src:"assets/edra-char-1.jpg",caption:"الشخصية"},
+          {type:"image",src:"assets/edra-char-2.jpg",caption:"منظور الشخصية"},
+          {type:"image",src:"assets/edra-char-3.jpg",caption:"وضعية الجلوس"},
+          {type:"image",src:"assets/edra-ch-1.jpg",caption:"تجسيد الشخصية في المقهى"}
+        ] },
+      { id:"celebrity-invitations", name:"دعوات المشاهير", tagline:"إدرا يجهّز قهوتك، وانت باقي عليك تشرفنا", type:"علاقات عامة · مؤثرين", date:"الافتتاح", platforms:"منصات التواصل · المؤثرين",
+        summary:"بدل الدعوة التقليدية، دعوة مرئية مخصصة لكل مشهور: مقطع لآلة الإسبريسو أثناء تحضير القهوة، تظهر فيه شخصية إدرا جالسة تنتظر، مع اسم الضيف ورسالة الدعوة.",
+        role:"إعداد قائمة المشاهير، وابتكار فكرة الدعوة المرئية، والتنسيق مع المدعوين.",
+        highlightsTitle:"أبرز المحاور",
+        highlights:[
+          ["قائمة المشاهير","إعداد قائمة المشاهير والمؤثرين المناسبين لجمهور إدرا."],
+          ["الدعوة المرئية","تحويل الدعوة إلى مقطع عفوي يجمع القهوة والشخصية في مشهد واحد."],
+          ["التخصيص","مقطع باسم كل ضيف، مع QR يقود إلى تفاصيل الافتتاح."]
+        ],
+        outcome:"دعوات مختلفة وقابلة للمشاركة، تعرّف الضيوف بشخصية إدرا قبل وصولهم.",
+        media:[
+          {type:"video",src:"assets/edra-pr.mp4",poster:"assets/edra-pr-poster.jpg"},
+          {type:"image",src:"assets/edra-pr-1.jpg",caption:"الشخصية تنتظر القهوة"},
+          {type:"image",src:"assets/edra-pr-2.jpg",caption:"دعوة مخصصة"}
+        ] },
+      { id:"edra-game", name:"لعبة إدرا", type:"تجربة رقمية · ولاء", date:"ديسمبر 2026", platforms:"QR داخل المقهى",
+        summary:"لعبة جوال بشخصية إدرا، يمسح العميل رمز QR عند الكاشير ويلعب وهو ينتظر طلبه، لتتحول دقائق الانتظار إلى تجربة ممتعة مرتبطة بالعلامة.",
+        role:"فكرة اللعبة وتصميمها وبرمجتها، ونشر رمز QR في أرجاء المقهى.",
+        highlightsTitle:"أبرز المحاور",
+        highlights:[
+          ["الفكرة","استثمار وقت الانتظار عند الكاشير في تجربة تفاعلية بشخصية إدرا."],
+          ["التصميم والبرمجة","تصميم اللعبة بهوية إدرا وبرمجتها لتعمل مباشرة من جوال العميل."],
+          ["برنامج الولاء","يسجّل العميل رقمه، ومن يحقق 5000 نقطة في جولة واحدة يحصل على كود قهوة مجانية، بحد قهوة واحدة أسبوعيًا."],
+          ["الانتشار","طباعة رمز QR ونشره في كل أرجاء المقهى."]
+        ],
+        outcome:"تجربة رقمية تربط العميل بشخصية إدرا وتشجّعه على العودة.",
+        media:[
+          {type:"image",src:"assets/edra-char-1.jpg",caption:"شخصية اللعبة"}
+        ] }
+    ]
+  },
   {
     id:"moreq", name:"مورق", nameEn:"", color:"#1B5260", accent:"#1B5260",
     logo:"assets/moreq-logo-white.png",
@@ -1010,7 +1109,7 @@ const pages = {
           ${c.role?`<div class="cv-role rv d4"><small>دوري في الحملة</small>${c.role}</div>`:""}
           ${c.idea?`<div class="cv-role rv d4" style="margin-top:12px"><small>الفكرة</small>${c.idea}</div>`:""}
         </div>
-        ${vid?`<div class="phone rv d2" data-phone><video src="${vid.src}" ${vid.poster?`poster="${vid.poster}"`:""} autoplay muted loop playsinline preload="metadata"></video><button class="sound" data-sound>🔊 شغّل بالصوت</button></div>`:""}
+        ${vid?`<div class="phone rv d2${vid.wide?" wide":""}" data-phone><video src="${vid.src}" ${vid.poster?`poster="${vid.poster}"`:""} autoplay muted loop playsinline preload="metadata"></video><button class="sound" data-sound>🔊 شغّل بالصوت</button></div>`:""}
       </div>
       ${steps.length?`<div class="cv-steps">
         <div class="cv-steps-head"><span class="eyebrow">تفاصيل التنفيذ</span><h2>${c.highlightsTitle||"أبرز الأعمال المنفذة"}</h2><p>${steps.length} محاور عملت عليها في هذه الحملة.</p><div class="big">${String(steps.length).padStart(2,"0")}</div></div>
