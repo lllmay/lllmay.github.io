@@ -135,14 +135,14 @@ h1.title{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:600;line-height:1.25;let
 .btn.ghost:hover{background:var(--text);color:#fff}
 
 /* ---------- Services ---------- */
-.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:60px}
-.svc{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 30px;transition:.5s var(--ease);position:relative;overflow:hidden;opacity:0;animation:up .9s var(--ease) forwards}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:50px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 22px;transition:.5s var(--ease);position:relative;overflow:hidden;opacity:0;animation:up .9s var(--ease) forwards}
 .svc:hover{transform:translateY(-8px);background:#fff;box-shadow:0 24px 50px -20px rgba(0,0,0,.18)}
 .svc .num{font-family:'Inter';font-size:.8rem;color:var(--soft);letter-spacing:2px}
-.svc .ic{width:52px;height:52px;border-radius:16px;background:var(--text);color:#fff;display:grid;place-items:center;margin:26px 0 22px}
-.svc .ic svg{width:24px;height:24px}
-.svc h3{font-size:1.2rem;font-weight:600;margin-bottom:10px}
-.svc p{font-size:.95rem;color:var(--muted);line-height:1.95}
+.svc .ic{width:42px;height:42px;border-radius:13px;background:var(--text);color:#fff;display:grid;place-items:center;margin:16px 0 14px}
+.svc .ic svg{width:20px;height:20px}
+.svc h3{font-size:1.02rem;font-weight:600;margin-bottom:6px;line-height:1.5}
+.svc p{font-size:.85rem;color:var(--muted);line-height:1.85}
 
 /* ---------- Work (folders desk) ---------- */
 .desk-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
@@ -437,6 +437,7 @@ body.locked{overflow:hidden}
   .about,.camp-hero,.contact{grid-template-columns:1fr;gap:40px}
   .about-photo{position:relative;top:0;max-width:420px}
   .camps{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:680px){
   .menu{position:fixed;top:68px;inset-inline:12px;flex-direction:column;gap:0;background:#fff;border-radius:20px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.12);display:none}
@@ -445,12 +446,12 @@ body.locked{overflow:hidden}
   .menu a.active::after{display:none}
   .burger{display:block}
   .section{padding:110px 0 70px}
-  .svc-grid{gap:10px;margin-top:40px}
-  .svc{padding:20px 16px;border-radius:20px}
-  .svc .ic{width:40px;height:40px;border-radius:12px;margin:14px 0 12px}
-  .svc .ic svg{width:20px;height:20px}
-  .svc h3{font-size:.98rem;line-height:1.5;margin-bottom:6px}
-  .svc p{font-size:.8rem;line-height:1.8}
+  .svc-grid{grid-template-columns:repeat(4,1fr);gap:8px;margin-top:36px}
+  .svc{padding:14px 6px 12px;border-radius:16px;text-align:center;display:flex;flex-direction:column;align-items:center}
+  .svc .num,.svc p{display:none}
+  .svc .ic{width:38px;height:38px;border-radius:12px;margin:0 0 10px}
+  .svc .ic svg{width:18px;height:18px}
+  .svc h3{font-size:.74rem;line-height:1.55;margin:0}
   .facts{grid-template-columns:1fr 1fr 1fr;gap:10px}
   .fact{padding:16px}.fact b{font-size:1.5rem}
   .desk{grid-template-columns:repeat(2,1fr);gap:40px 10px}
@@ -527,20 +528,14 @@ const ME = {
 };
 
 const SERVICES = [
-  ["تصوير الريلز والمقاطع", "تخطيط وتصوير ريلز ومقاطع مرئية للحملات والمنتجات والفعاليات بأسلوب يناسب المنصات.", "M3 7h3l2-3h8l2 3h3v13H3zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"],
-  ["إدارة المشاريع التسويقية", "قيادة المشروع من التخطيط إلى التسليم: جداول زمنية، تنسيق الفرق، ومتابعة جودة التنفيذ.", "M3 7h18M3 12h18M3 17h12"],
-  ["التخطيط والاستراتيجيات التسويقية", "دراسة السوق والجمهور والمنافسين، وبناء توجه استراتيجي بأهداف واضحة.", "M12 3v18M3 12h18M5 5l14 14"],
-  ["إدارة الحملات الإعلانية", "تخطيط الحملات وإطلاقها ومتابعة أدائها حتى تحقق أهدافها.", "M3 11l18-8-8 18-2-8-8-2z"],
-  ["إدارة وتطوير العلامات التجارية", "بناء شخصية العلامة ورسائلها وتطوير حضورها بشكل متسق.", "M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"],
-  ["صناعة المحتوى الإبداعي", "أفكار وسيناريوهات ومحتوى مرئي يعكس صوت العلامة ويحرك الجمهور.", "M4 20l4-1 11-11-3-3L5 16l-1 4z"],
-  ["إدارة منصات التواصل الاجتماعي", "خطط محتوى، جدولة، إدارة التفاعل، ومتابعة الأداء.", "M7 8h10M7 12h6M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4 4V6a2 2 0 0 1 2-2z"],
-  ["التسويق عبر المؤثرين", "اختيار المؤثرين المناسبين وبناء تجارب تعزز وصول العلامة.", "M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.8M15.5 3.3a3.5 3.5 0 0 1 0 6.4"],
-  ["التصميم الإبداعي", "تصاميم ومواد بصرية للحملات والفروع والتغليف والتوزيعات.", "M9.5 14.5l-4 4a2 2 0 0 1-3-3l4-4M14 4l6 6-8 8-6-6z"],
-  ["خدمة العملاء وإدارة علاقاتهم", "تحسين تجربة العميل وبناء علاقة مستمرة معه.", "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"],
-  ["تنسيق قوائم الطعام والمنتجات", "ترتيب القوائم وعرض المنتجات بطريقة جذابة وواضحة.", "M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"],
-  ["تطوير الأفكار والمفاهيم الإبداعية", "ابتكار مفاهيم وثيمات للحملات والمناسبات تُترجم إلى تجارب متكاملة.", "M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"],
-  ["إعداد الخطط التسويقية", "خطط تسويقية سنوية وموسمية بأهداف ومراحل واضحة.", "M6 3h9l5 5v13H6zM14 3v6h6M9 13h8M9 17h6"],
-  ["تنسيق التعاون مع المشاهير والمؤثرين", "إدارة الدعوات والتعاونات والتنسيق مع المشاهير من البداية للنهاية.", "M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"]
+  ["تصوير الريلز والمقاطع", "تخطيط وتصوير ريلز ومقاطع للحملات والمنتجات.", "M3 7h3l2-3h8l2 3h3v13H3zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"],
+  ["التخطيط والاستراتيجيات", "دراسة السوق والجمهور وبناء خطة بأهداف واضحة.", "M12 3v18M3 12h18M5 5l14 14"],
+  ["إدارة الحملات الإعلانية", "تخطيط الحملات وإطلاقها ومتابعة أدائها.", "M3 11l18-8-8 18-2-8-8-2z"],
+  ["إدارة المشاريع التسويقية", "من الفكرة إلى التسليم، مع تنسيق الفرق ومتابعة الجودة.", "M3 7h18M3 12h18M3 17h12"],
+  ["بناء العلامات التجارية", "شخصية العلامة ورسائلها وحضورها المتسق.", "M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"],
+  ["صناعة المحتوى الإبداعي", "أفكار وسيناريوهات ومحتوى يعكس صوت العلامة.", "M4 20l4-1 11-11-3-3L5 16l-1 4z"],
+  ["إدارة منصات التواصل", "خطط محتوى وجدولة وإدارة تفاعل وقياس أداء.", "M7 8h10M7 12h6M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4 4V6a2 2 0 0 1 2-2z"],
+  ["المؤثرين والمشاهير", "اختيار المؤثرين وتنسيق التعاونات من البداية للنهاية.", "M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.8M15.5 3.3a3.5 3.5 0 0 1 0 6.4"]
 ];
 
 /* البراندات
@@ -933,7 +928,7 @@ const pages = {
         <div class="sx-num rv">01</div>
       </div>
       <div class="svc-grid">${SERVICES.map((s,i)=>`
-        <div class="svc rv d${(i%2)+1}">
+        <div class="svc rv d${(i%4)+1}">
           <span class="num">${String(i+1).padStart(2,"0")}</span>
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="${s[2]}"/></svg></div>
           <h3>${s[0]}</h3><p>${s[1]}</p>
