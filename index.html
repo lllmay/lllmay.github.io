@@ -1064,7 +1064,7 @@ const pages = {
         <div class="h2-bio">${ME.bio.map((p,i)=>`<p class="rv d${i+3}">${p}</p>`).join("")}</div>
         <div class="h2-cta rv d5"><a class="btn dark" href="#work">استكشف أعمالي ${ARROW}</a><a class="btn ghost" href="#contact">تواصل معي</a></div>
         <div class="h2-stats rv d5">
-          <div><b>${BRANDS.length}</b><span>علامات تجارية</span></div>
+          <div><b>+10</b><span>علامات تجارية عملت معها</span></div>
           <div><b>${totalCamps}</b><span>حملة ومشروع</span></div>
           <div><b>2023</b><span>بداية مسيرتي في التسويق</span></div>
         </div>
@@ -1075,7 +1075,7 @@ const pages = {
     <div class="marq"><div class="t">${[0,1].map(()=>`<span>إدارة الحملات</span><span>الاستراتيجيات التسويقية</span><span>بناء الهوية</span><span>المحتوى الإبداعي</span><span>تجارب العملاء</span><span>إطلاق المنتجات</span>`).join("")}</div></div>
 
     <div class="trust"><div class="wrap">
-      <span class="trust-l">علامات تجارية عملت معها</span>
+      <span class="trust-l">من العلامات التي عملت معها</span>
       <div class="trust-row">${BRANDS.map(b=>`<a class="tb" href="#b-${b.id}" style="--c:${b.accent||b.color}" title="${b.name}">${b.logo?`<img src="${b.logo}" alt="${b.name}">`:`<b>${b.nameEn||b.name}</b>`}</a>`).join("")}</div>
     </div></div>
 
