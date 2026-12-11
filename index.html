@@ -3,11 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ميّ عبدالعزيز</title>
-<meta name="description" content="ميّ عبدالعزيز — أخصائية تسويق. مختارات من الحملات والعلامات التجارية.">
-<meta property="og:title" content="ميّ عبدالعزيز | Marketing Specialist">
-<meta property="og:description" content="استكشف أرشيف الحملات والعلامات التجارية.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 26a8 8 0 0 1 8-8h22l10 10h36a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z' fill='%231C1C1E'/></svg>">
+<title>ميّ عبدالعزيز | أخصائية تسويق</title>
+<meta name="description" content="ميّ عبدالعزيز، أخصائية تسويق منذ 2023: إدارة الحملات والافتتاحات وبناء حضور العلامات التجارية. مختارات من أعمالي مع إدرا ومورق ورسل ويومق وRed Cow.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lllmay.github.io/">
+<meta property="og:site_name" content="ميّ عبدالعزيز">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="ميّ عبدالعزيز | أخصائية تسويق · Marketing Specialist">
+<meta property="og:description" content="ملف أعمال ميّ عبدالعزيز: حملات تسويقية وافتتاحات وتجارب لعلامات تجارية مثل إدرا ومورق ورسل ويومق وRed Cow.">
+<meta property="og:image" content="https://lllmay.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lllmay.github.io/assets/og-image.jpg">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://lllmay.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M8 26a8 8 0 0 1 8-8h22l10 10h36a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H16a8 8 0 0 1-8-8z' fill='%233FAEEA'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -410,6 +421,28 @@ body.locked{overflow:hidden}
 
 /* ---------- Scroll sections ---------- */
 .sx{padding:120px 0;position:relative}
+.h2-stats{display:flex;gap:clamp(28px,5vw,64px);margin-top:56px;padding-top:30px;border-top:1px solid var(--line);max-width:760px;flex-wrap:wrap}
+.h2-stats div{display:flex;flex-direction:column;gap:6px}
+.h2-stats b{font-family:'Inter';font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:600;line-height:1;letter-spacing:-1px}
+.h2-stats span{font-size:.85rem;color:var(--muted)}
+.trust{padding:34px 0;border-bottom:1px solid var(--line)}
+.trust .wrap{display:flex;align-items:center;gap:30px;flex-wrap:wrap;justify-content:space-between}
+.trust-l{font-size:.85rem;color:var(--muted)}
+.trust-row{display:flex;gap:12px;flex-wrap:wrap}
+.tb{height:58px;min-width:96px;padding:0 18px;border-radius:16px;background:var(--c);display:grid;place-items:center;color:#fff;transition:.4s var(--ease);filter:grayscale(.15)}
+.tb:hover{transform:translateY(-4px);filter:none;box-shadow:0 14px 30px -14px var(--c)}
+.tb img{max-height:30px;max-width:88px;object-fit:contain}
+.tb b{font-family:'Inter';font-size:.9rem;font-weight:600;white-space:nowrap}
+.feat-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-top:60px;margin-bottom:24px;flex-wrap:wrap}
+.feat-head h3{font-size:1.45rem;font-weight:600}
+.feat-head span{font-size:.9rem;color:var(--muted)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat.big{grid-column:1/-1;aspect-ratio:21/9}
+.feat.big.playing video{opacity:1}
+.feat .meta{padding:28px}
+.feat.big .meta{padding:40px}
+.feat.big h3{font-size:clamp(1.6rem,3vw,2.4rem)}
+.feat .tg{font-family:'Inter';font-size:.8rem;letter-spacing:1px;opacity:.85;margin-top:8px}
 .sx + .sx{border-top:1px solid var(--line)}
 .sx-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:56px;flex-wrap:wrap}
 .sx-num{font-family:'Inter';font-size:clamp(4rem,10vw,8rem);font-weight:700;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(63,174,234,.45)}
@@ -439,6 +472,8 @@ body.locked{overflow:hidden}
   .about,.camp-hero,.contact{grid-template-columns:1fr;gap:40px}
   .about-photo{position:relative;top:0;max-width:420px}
   .camps{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  .feat.big{aspect-ratio:16/10}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:680px){
@@ -455,6 +490,17 @@ body.locked{overflow:hidden}
   .svc .ic svg{width:18px;height:18px}
   .svc h3{font-size:.74rem;line-height:1.55;margin:0}
   .facts{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .feat-grid{grid-template-columns:1fr;gap:14px}
+  .feat.big{aspect-ratio:4/5}
+  .feat.big .meta{padding:26px}
+  .trust .wrap{flex-direction:column;align-items:flex-start;gap:14px}
+  .trust-row{gap:8px}
+  .trust-row{display:grid;grid-template-columns:repeat(5,1fr);width:100%}
+  .tb{height:46px;min-width:0;padding:0 6px;border-radius:12px}
+  .tb img{max-height:22px;max-width:100%}
+  .tb b{font-size:.72rem}
+  .scroll-cue2{display:none}
+  .h2-stats{gap:24px;margin-top:40px}
   .fact{padding:16px}.fact b{font-size:1.5rem}
   .desk{grid-template-columns:repeat(2,1fr);gap:40px 10px}
   .desk .folder{--w:110px}
@@ -515,11 +561,11 @@ const ME = {
     "أعمل على تحويل الأهداف التجارية إلى حلول تسويقية مدروسة، تجمع بين التفكير الاستراتيجي والإبداع، مع التركيز على بناء هوية العلامة التجارية، وتعزيز حضورها، وتحقيق أثر ملموس لدى الجمهور."
   ],
   about: [
-    "أنا ميّ عبدالعزيز، مدير مشاريع تسويقية بخبرة 4 سنوات في قيادة الحملات وبناء حضور العلامات التجارية. أجمع بين التفكير الاستراتيجي والحس الإبداعي، وأحرص أن يكون لكل حملة هدف واضح ورسالة تصل.",
+    "أنا ميّ عبدالعزيز، أعمل في التسويق وإدارة المشاريع التسويقية منذ عام 2023، في قيادة الحملات وبناء حضور العلامات التجارية. أجمع بين التفكير الاستراتيجي والحس الإبداعي، وأحرص أن يكون لكل حملة هدف واضح ورسالة تصل.",
     "أعمل مع العلامات التجارية في التخطيط للحملات، وإدارة فرق المحتوى والتصميم، ومتابعة التنفيذ على المنصات الرقمية، وقياس الأداء وتحويل الأرقام إلى قرارات.",
     "مشاريعي تتنوع بين إطلاق المنتجات، وحملات المواسم والمناسبات، وبناء الهوية التسويقية، وإدارة حسابات التواصل الاجتماعي للمطاعم والمتاجر والعلامات الاستهلاكية."
   ],
-  facts: [["4+","سنوات خبرة"],["[ ]","علامة تجارية"],["[ ]","حملة تسويقية"]],
+  facts: [],
   chips: ["إدارة المشاريع","الاستراتيجيات","الحملات الإعلانية","المحتوى الإبداعي"],
   contact: [
     ["واتساب", "0553074021", "https://wa.me/966553074021"],
@@ -539,6 +585,9 @@ const SERVICES = [
   ["إدارة منصات التواصل", "خطط محتوى وجدولة وإدارة تفاعل وقياس أداء.", "M7 8h10M7 12h6M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-4 4V6a2 2 0 0 1 2-2z"],
   ["المؤثرين والمشاهير", "اختيار المؤثرين وتنسيق التعاونات من البداية للنهاية.", "M16 19v-1a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v1M9.5 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM21 19v-1a4 4 0 0 0-3-3.8M15.5 3.3a3.5 3.5 0 0 1 0 6.4"]
 ];
+
+/* أبرز الحملات في الصفحة الرئيسية: [id البراند, id الحملة] — الأولى تظهر كبيرة */
+const FEATURED = [["edra","grand-opening"],["moreq","first-anniversary"],["moreq","happy-qassim-month"],["rasl","national-day"]];
 
 /* البراندات
    id: اسم إنجليزي قصير بدون مسافات (يظهر في الرابط)
@@ -1014,11 +1063,21 @@ const pages = {
         <div class="h2-role rv d2"><span>${ME.role}</span><span class="sep"></span><span class="en">${ME.roleEn}</span></div>
         <div class="h2-bio">${ME.bio.map((p,i)=>`<p class="rv d${i+3}">${p}</p>`).join("")}</div>
         <div class="h2-cta rv d5"><a class="btn dark" href="#work">استكشف أعمالي ${ARROW}</a><a class="btn ghost" href="#contact">تواصل معي</a></div>
+        <div class="h2-stats rv d5">
+          <div><b>${BRANDS.length}</b><span>علامات تجارية</span></div>
+          <div><b>${totalCamps}</b><span>حملة ومشروع</span></div>
+          <div><b>2023</b><span>بداية مسيرتي في التسويق</span></div>
+        </div>
       </div>
       <div class="scroll-cue2"><span class="en">SCROLL</span><i></i></div>
     </section>
 
     <div class="marq"><div class="t">${[0,1].map(()=>`<span>إدارة الحملات</span><span>الاستراتيجيات التسويقية</span><span>بناء الهوية</span><span>المحتوى الإبداعي</span><span>تجارب العملاء</span><span>إطلاق المنتجات</span>`).join("")}</div></div>
+
+    <div class="trust"><div class="wrap">
+      <span class="trust-l">علامات تجارية عملت معها</span>
+      <div class="trust-row">${BRANDS.map(b=>`<a class="tb" href="#b-${b.id}" style="--c:${b.accent||b.color}" title="${b.name}">${b.logo?`<img src="${b.logo}" alt="${b.name}">`:`<b>${b.nameEn||b.name}</b>`}</a>`).join("")}</div>
+    </div></div>
 
     <section class="sx" id="s-services" data-sec="services" data-label="خدماتي"><div class="wrap">
       <div class="sx-head">
@@ -1042,7 +1101,18 @@ const pages = {
         <p class="sx-sub rv d2">عملت مع عدد من العلامات التجارية، وهذه مختارات منها. كل ملف يمثل علامة تجارية، افتحه لتستكشف حملاتها ومخرجاتها.</p></div>
         <div class="sx-num rv">02</div>
       </div>
-      <div class="desk">${BRANDS.map((b,i)=>`<div class="rv d${(i%4)+1}">${folderHTML(b,"data-sub")}</div>`).join("")}</div>
+      <div class="feat-head rv"><h3>أبرز الحملات</h3><span>مختارات من أقوى أعمالي</span></div>
+      <div class="feat-grid">${FEATURED.map(([bid,cid],k)=>{
+        const b=BRANDS.find(x=>x.id===bid), c=b&&b.campaigns.find(x=>x.id===cid); if(!c) return "";
+        const vid=c.media.find(m=>m.type==="video"&&m.src), img=c.media.find(m=>m.type==="image"&&m.src);
+        const poster=(vid&&vid.poster)||(img&&img.src)||"";
+        return `<a class="camp2 feat rv d${(k%3)+1}${k===0?" big":""}" href="#c-${b.id}--${c.id}" style="--c:${b.accent||b.color}">
+          ${poster?`<img src="${poster}" alt="" loading="lazy">`:""}${vid?`<video src="${vid.src}" muted loop playsinline preload="none"></video>`:""}
+          <span class="play">${ARROW}</span>
+          <div class="meta"><span class="type">${b.name} · ${c.type}</span><h3>${c.name}</h3>${c.tagline?`<p class="tg">«${c.tagline}»</p>`:""}</div>
+        </a>`}).join("")}</div>
+      <div class="feat-head rv" style="margin-top:90px"><h3>كل الملفات</h3><span>افتح ملف أي علامة لتشوف حملاتها</span></div>
+      <div class="desk" style="margin-top:40px">${BRANDS.map((b,i)=>`<div class="rv d${(i%4)+1}">${folderHTML(b,"data-sub")}</div>`).join("")}</div>
     </div></section>
 
     <section class="sx" id="s-contact" data-sec="contact" data-label="تواصل"><div class="wrap">
@@ -1204,6 +1274,12 @@ function initMain(){
   const moveGlow = (x,y)=>{ if(glow) glow.style.transform=`translate(${x}px,${y}px) translate(-50%,-50%)`; };
   moveGlow(hero.offsetWidth*.75, hero.offsetHeight*.35);
   hero.addEventListener("pointermove", e=>{ const r=hero.getBoundingClientRect(); moveGlow(e.clientX-r.left, e.clientY-r.top); });
+  /* أبرز الحملات: الكبيرة تشتغل لما تظهر، والباقي عند المرور */
+  document.querySelectorAll(".feat").forEach(card=>{ const v=card.querySelector("video"); if(!v) return;
+    if(card.classList.contains("big") && 'IntersectionObserver' in window){
+      new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ v.preload="auto"; v.play().then(()=>card.classList.add("playing")).catch(()=>{}); } else v.pause(); }),{threshold:.35}).observe(card);
+    } else { card.addEventListener("mouseenter",()=>{v.preload="auto"; v.play().catch(()=>{});}); card.addEventListener("mouseleave",()=>v.pause()); }
+  });
 }
 
 /* scroll progress + header */
