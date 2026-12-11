@@ -1074,10 +1074,6 @@ const pages = {
 
     <div class="marq"><div class="t">${[0,1].map(()=>`<span>إدارة الحملات</span><span>الاستراتيجيات التسويقية</span><span>بناء الهوية</span><span>المحتوى الإبداعي</span><span>تجارب العملاء</span><span>إطلاق المنتجات</span>`).join("")}</div></div>
 
-    <div class="trust"><div class="wrap">
-      <span class="trust-l">من العلامات التي عملت معها</span>
-      <div class="trust-row">${BRANDS.map(b=>`<a class="tb" href="#b-${b.id}" style="--c:${b.accent||b.color}" title="${b.name}">${b.logo?`<img src="${b.logo}" alt="${b.name}">`:`<b>${b.nameEn||b.name}</b>`}</a>`).join("")}</div>
-    </div></div>
 
     <section class="sx" id="s-services" data-sec="services" data-label="خدماتي"><div class="wrap">
       <div class="sx-head">
@@ -1101,18 +1097,7 @@ const pages = {
         <p class="sx-sub rv d2">عملت مع عدد من العلامات التجارية، وهذه مختارات منها. كل ملف يمثل علامة تجارية، افتحه لتستكشف حملاتها ومخرجاتها.</p></div>
         <div class="sx-num rv">02</div>
       </div>
-      <div class="feat-head rv"><h3>أبرز الحملات</h3><span>مختارات من أقوى أعمالي</span></div>
-      <div class="feat-grid">${FEATURED.map(([bid,cid],k)=>{
-        const b=BRANDS.find(x=>x.id===bid), c=b&&b.campaigns.find(x=>x.id===cid); if(!c) return "";
-        const vid=c.media.find(m=>m.type==="video"&&m.src), img=c.media.find(m=>m.type==="image"&&m.src);
-        const poster=(vid&&vid.poster)||(img&&img.src)||"";
-        return `<a class="camp2 feat rv d${(k%3)+1}${k===0?" big":""}" href="#c-${b.id}--${c.id}" style="--c:${b.accent||b.color}">
-          ${poster?`<img src="${poster}" alt="" loading="lazy">`:""}${vid?`<video src="${vid.src}" muted loop playsinline preload="none"></video>`:""}
-          <span class="play">${ARROW}</span>
-          <div class="meta"><span class="type">${b.name} · ${c.type}</span><h3>${c.name}</h3>${c.tagline?`<p class="tg">«${c.tagline}»</p>`:""}</div>
-        </a>`}).join("")}</div>
-      <div class="feat-head rv" style="margin-top:90px"><h3>كل الملفات</h3><span>افتح ملف أي علامة لتشوف حملاتها</span></div>
-      <div class="desk" style="margin-top:40px">${BRANDS.map((b,i)=>`<div class="rv d${(i%4)+1}">${folderHTML(b,"data-sub")}</div>`).join("")}</div>
+      <div class="desk">${BRANDS.map((b,i)=>`<div class="rv d${(i%4)+1}">${folderHTML(b,"data-sub")}</div>`).join("")}</div>
     </div></section>
 
     <section class="sx" id="s-contact" data-sec="contact" data-label="تواصل"><div class="wrap">
